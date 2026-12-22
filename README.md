@@ -114,7 +114,7 @@ A retro web tribute to Nintendo. [Explore Nintendo Retro ↗](https://nintendo-r
 <h4 align="center"><img src="assets/profile/phantom-trail.png" width="208" height="33" alt="Phantom Trail — Contribution summary"></h4>
 
 <!-- activity:start -->
-<p align="center"><strong>2026</strong> · 236 contributions · Best streak: 28 days</p>
+<p align="center"><strong>2026</strong> · 237 contributions · Best streak: 29 days</p>
 <!-- activity:end -->
 
 <div align="center">
