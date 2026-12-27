@@ -6,11 +6,11 @@
  <path d="M369 12l4.7 10h11l-8.8 7.2 3.2 10.8-10.1-6.6-9.7 6.6 3-10.8-9-7.2h11Z" fill="none" stroke="#fff" stroke-width="1.6"/>
  <g font-family="Arial, Helvetica, sans-serif">
   <text x="30" y="36" fill="#080808" font-size="18" font-style="italic" font-weight="900">MOST USED LANGUAGES</text>
-  <rect x="19" y="72" width="362" height="12" fill="#352b30"/><rect x="19" y="72" width="148.08870568566988" height="12" fill="#f1e05a"/><path d="M19 108h9l-2 9h-9Z" fill="#f1e05a"/><text x="34" y="120" fill="#fff" font-size="14" >JavaScript 40.9%</text>
-<rect x="167.08870568566988" y="72" width="86.66585699829126" height="12" fill="#3178c6"/><path d="M202 108h9l-2 9h-9Z" fill="#3178c6"/><text x="217" y="120" fill="#fff" font-size="14" >TypeScript 23.9%</text>
-<rect x="253.75456268396113" y="72" width="42.571237699711254" height="12" fill="#e34c26"/><path d="M19 139h9l-2 9h-9Z" fill="#e34c26"/><text x="34" y="151" fill="#fff" font-size="14" >HTML 11.8%</text>
-<rect x="296.3258003836724" y="72" width="30.76712323657473" height="12" fill="#a563df"/><path d="M202 139h9l-2 9h-9Z" fill="#a563df"/><text x="217" y="151" fill="#fff" font-size="14" >CSS 8.5%</text>
-<rect x="327.0929236202471" y="72" width="28.22320289242588" height="12" fill="#3572a5"/><path d="M19 170h9l-2 9h-9Z" fill="#3572a5"/><text x="34" y="182" fill="#fff" font-size="14" >Python 7.8%</text>
-<rect x="355.316126512673" y="72" width="20.814102403901924" height="12" fill="#8598a8"/><path d="M202 170h9l-2 9h-9Z" fill="#8598a8"/><text x="217" y="182" fill="#fff" font-size="14" >Java 5.7%</text><text x="19" y="222" fill="#d5c8cd" font-size="12" >By code size in public, non-fork repositories.</text><text x="19" y="242" fill="#d5c8cd" font-size="12" >Includes profile automation.</text>
+  <rect x="19" y="72" width="362" height="12" fill="#352b30"/><rect x="19" y="72" width="160.2618525678908" height="12" fill="#f1e05a"/><path d="M19 108h9l-2 9h-9Z" fill="#f1e05a"/><text x="34" y="120" fill="#fff" font-size="14" >JavaScript 44.3%</text>
+<rect x="179.2618525678908" y="72" width="84.70572820492816" height="12" fill="#3178c6"/><path d="M202 108h9l-2 9h-9Z" fill="#3178c6"/><text x="217" y="120" fill="#fff" font-size="14" >TypeScript 23.4%</text>
+<rect x="263.96758077281896" y="72" width="41.8511001392286" height="12" fill="#e34c26"/><path d="M19 139h9l-2 9h-9Z" fill="#e34c26"/><text x="34" y="151" fill="#fff" font-size="14" >HTML 11.6%</text>
+<rect x="305.81868091204757" y="72" width="30.988741769417175" height="12" fill="#a563df"/><path d="M202 139h9l-2 9h-9Z" fill="#a563df"/><text x="217" y="151" fill="#fff" font-size="14" >CSS 8.6%</text>
+<rect x="336.80742268146474" y="72" width="20.343348143308845" height="12" fill="#8598a8"/><path d="M19 170h9l-2 9h-9Z" fill="#8598a8"/><text x="34" y="182" fill="#fff" font-size="14" >Java 5.6%</text>
+<rect x="357.1507708247736" y="72" width="19.089598103662052" height="12" fill="#3572a5"/><path d="M202 170h9l-2 9h-9Z" fill="#3572a5"/><text x="217" y="182" fill="#fff" font-size="14" >Python 5.3%</text><text x="19" y="222" fill="#d5c8cd" font-size="12" >By code size in public, non-fork repositories.</text><text x="19" y="242" fill="#d5c8cd" font-size="12" >Includes profile automation.</text>
  </g>
 </svg>

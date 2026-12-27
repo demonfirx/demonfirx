@@ -1,19 +1,19 @@
 {
   "login": "demonfirx",
   "name": "Dewa Bagus Odie",
-  "generatedAt": "2026-12-27T06:35:50.985Z",
+  "generatedAt": "2026-12-27T11:52:29.336Z",
   "source": "GitHub public endpoints only",
   "stats": {
     "publicRepositories": 16,
     "stars": 0,
     "publicPRs": 9,
     "publicIssues": 1,
-    "publicCommits": 275
+    "publicCommits": 285
   },
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 1096729
+      "bytes": 1214347
     },
     {
       "name": "TypeScript",
@@ -21,19 +21,19 @@
     },
     {
       "name": "HTML",
-      "bytes": 315278
+      "bytes": 317117
     },
     {
       "name": "CSS",
-      "bytes": 227858
-    },
-    {
-      "name": "Python",
-      "bytes": 209018
+      "bytes": 234810
     },
     {
       "name": "Java",
       "bytes": 154147
+    },
+    {
+      "name": "Python",
+      "bytes": 144647
     },
     {
       "name": "C++",
@@ -46,7 +46,7 @@
   ],
   "calendar": {
     "year": 2026,
-    "total": 302,
+    "total": 312,
     "bestStreak": 33,
     "days": [
       {
@@ -1851,8 +1851,8 @@
       },
       {
         "date": "2026-12-27",
-        "count": 6,
-        "level": 1
+        "count": 16,
+        "level": 2
       },
       {
         "date": "2026-12-28",
